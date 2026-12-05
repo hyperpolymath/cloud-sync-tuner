@@ -55,4 +55,8 @@ depends = ["test:tray", "test:overlay"]
 run = "bun install --frozen-lockfile && bunx --no-install --bun prettier --check ."
 
 [tasks.fmt]
-run = "bun install --frozen-lockfile && bunx --no-install --bun prettier --write ."
+run = [
+  "bun install --frozen-lockfile && bunx --no-install --bun prettier --write .",
+  "cargo fmt --manifest-path overlay-daemon/Cargo.toml",
+  "cargo fmt --manifest-path tray-daemon/Cargo.toml",
+]

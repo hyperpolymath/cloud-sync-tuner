@@ -2,6 +2,9 @@
 # Prettier must not reformat them.
 package.json
 pnpm-lock.yaml
+# Per-crate Cargo build output.
+overlay-daemon/target/
+tray-daemon/target/
 # Files without a Prettier baseline (not yet formatted); remove entries as they are formatted.
 .github/CONTRIBUTING.md
 .github/label-classifier.json
