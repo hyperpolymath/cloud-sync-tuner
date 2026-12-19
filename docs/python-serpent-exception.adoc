@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: CC-BY-SA-4.0
+= Python serpent exception note
+
+The serpent reared its head here. Python in this repo is contrary
+to estate wishes: it is a Python adapter limitation of other
+people's systems, not our code. Nautilus host requires Python for its extension API.
+Do not rewrite the adapter in Zig/C -- not worth it. Named
+exception only; rogue one-off Python elsewhere should be ported
+or deleted, never exempted. (Jonathan, 18/12/2026)
