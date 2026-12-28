@@ -12,7 +12,7 @@ permissions: read-all
 
 jobs:
   analysis:
-    uses: hyperpolymath/standards/.github/workflows/scorecard-reusable.yml@8f2ee50841e216cd8c192eeb68953118190f105c
+    uses: metadatastician/standards/.github/workflows/scorecard-reusable.yml@28b9338f9591bd074ef7e1348e8f68555c37d406
     permissions:
       actions: read
       contents: read
